@@ -10,7 +10,7 @@ import os
 
 LIMIT = 140
 LINE = (
-    "National Leftovers Day: eat yesterday's dinner standing at the fridge, in formal silence, like a food critic judging your past self."
+    "National Leftovers Day: eat yesterday's dinner standing at the fridge, in solemn silence, like a food critic judging your past self."
 )
 
 
