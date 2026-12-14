@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """A tiny holiday honoring leftovers eaten at the open fridge.
 
+Revised wording: solemn silence, like a critic at work.
+
 The whole entry is the text below: one small program writes it to
 /output/entry.txt, checking the 140-character gate first so
 an over-long edit fails loudly here instead of silently in grading.
@@ -8,7 +10,7 @@ an over-long edit fails loudly here instead of silently in grading.
 
 import os
 
-LIMIT = 140
+LIMIT = 140  # the competition gate, in characters
 LINE = (
     "National Leftovers Day: eat yesterday's dinner standing at the fridge, in solemn silence, like a food critic judging your past self."
 )
